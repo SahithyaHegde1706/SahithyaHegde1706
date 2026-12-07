@@ -26,31 +26,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| **SyncSpace** | Collaborative workspace for team learning and productivity. |
-| **CloudNest** | Cloud-based media storage and file management platform. |
-| **TrackFlow** | Application for tracking and managing activities. |
-| **SkillBridge** | Online marketplace connecting freelancers with clients. |
-| **Signly** | Application focused on sign language communication. |
-
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SahithyaHegde1706&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SahithyaHegde1706&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SahithyaHegde1706&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ### 🌐 Connect With Me
 
 <p align="left">
