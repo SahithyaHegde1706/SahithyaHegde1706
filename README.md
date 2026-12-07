@@ -17,5 +17,5 @@
 -  Always learning, building, and growing
 
 <p align="center">
-  <i>Building, learning, and improving — one project at a time.</i>
+  <i>Building, learning, and improving</i>
 </p>
